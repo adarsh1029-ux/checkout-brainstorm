@@ -1,2 +1,3 @@
 Add guest checkout option
 Add progress bar to checkout
+Fix search bar not responding

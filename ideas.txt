@@ -1,3 +1,7 @@
 Add guest checkout option
 Add progress bar to checkout
+<<<<<<< Updated upstream
 Fix search bar not responding
+=======
+Improve payment error messages
+>>>>>>> Stashed changes

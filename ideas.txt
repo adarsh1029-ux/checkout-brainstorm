@@ -1,1 +1,2 @@
 Add guest checkout option
+Add progress bar to checkout
